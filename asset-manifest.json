@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/qiskit-fall-fest25/static/css/main.ae42ac5f.css",
+    "main.js": "/qiskit-fall-fest25/static/js/main.3f0e9cfb.js",
+    "index.html": "/qiskit-fall-fest25/index.html",
+    "main.ae42ac5f.css.map": "/qiskit-fall-fest25/static/css/main.ae42ac5f.css.map",
+    "main.3f0e9cfb.js.map": "/qiskit-fall-fest25/static/js/main.3f0e9cfb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ae42ac5f.css",
+    "static/js/main.3f0e9cfb.js"
+  ]
+}
